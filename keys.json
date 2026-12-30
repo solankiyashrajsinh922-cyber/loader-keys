@@ -7941,5 +7941,17 @@
       "WDX-E711EE144D8F"
     ],
     "key_type": "normal"
+  },
+  "H4X_MODZ_NORMAL_BUZ9L": {
+    "label": "Mangle",
+    "created_at": "2026-12-30T09:00:09.652Z",
+    "expires_at": null,
+    "duration": "",
+    "device_id": null,
+    "locked_at": null,
+    "active": true,
+    "max_devices": 1,
+    "connected_devices": [],
+    "key_type": "normal"
   }
 }
