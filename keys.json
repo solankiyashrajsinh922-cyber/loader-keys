@@ -7232,20 +7232,6 @@
     "connected_devices": [],
     "key_type": "mod_menu"
   },
-  "H4X_MODZ_NORMAL_F5LNA": {
-    "label": "Salman 3 me",
-    "created_at": "2026-09-27T13:28:21.046Z",
-    "expires_at": null,
-    "duration": "",
-    "device_id": "WDX-DDB56D2793F3",
-    "locked_at": "2026-09-27T15:03:04.732Z",
-    "active": true,
-    "max_devices": 1,
-    "connected_devices": [
-      "WDX-DDB56D2793F3"
-    ],
-    "key_type": "normal"
-  },
   "AURA_NG33B_2DYW2": {
     "label": "Free",
     "created_at": "2026-09-27T14:09:28.948Z",
