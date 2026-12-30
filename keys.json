@@ -7706,20 +7706,6 @@
     "connected_devices": [],
     "key_type": "mod_menu"
   },
-  "H4X_MODZ_NORMAL_NC4NP": {
-    "label": "Nagato",
-    "created_at": "2026-10-14T15:43:56.506Z",
-    "expires_at": null,
-    "duration": "",
-    "device_id": "WDX-129D52C9E19A",
-    "locked_at": "2026-10-18T03:14:01.666Z",
-    "active": true,
-    "max_devices": 1,
-    "connected_devices": [
-      "WDX-129D52C9E19A"
-    ],
-    "key_type": "normal"
-  },
   "AURA_7P52W_5QWFP": {
     "label": "No Label",
     "created_at": "2026-10-15T05:22:15.364Z",
