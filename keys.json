@@ -7961,11 +7961,13 @@
     "created_at": "2026-12-30T12:41:59.487Z",
     "expires_at": "2026-12-30T22:41:58.497Z",
     "duration": "",
-    "device_id": null,
-    "locked_at": null,
+    "device_id": "WDX-648039FCE8C5",
+    "locked_at": "2026-12-30T13:37:40.524Z",
     "active": true,
     "max_devices": 1,
-    "connected_devices": [],
+    "connected_devices": [
+      "WDX-648039FCE8C5"
+    ],
     "key_type": "normal"
   }
 }
